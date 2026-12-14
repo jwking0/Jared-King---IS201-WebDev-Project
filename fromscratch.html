@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fan page celebrating BYU Cougars football, its traditions, and game-day atmosphere.">
+    <title>Rise and Shout | BYU Football</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="#top" aria-label="Rise and Shout home">BYU FOOTBALL</a>
+        <nav aria-label="Page navigation">
+            <a href="#tradition">Tradition</a>
+            <a href="#game-day">Game-day</a>
+            <a href="#tableau">College football map</a>
+            <a class="resume-link" href="index.html">Jared King résumé</a>
+            <a href="webapp.html">Snake game</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <p class="eyebrow">Provo, Utah</p>
+            <h1>Rise and Shout</h1>
+            <p class="hero-copy">Protect LaVell's House</p>
+            <img class="hero-image" src="assets/img/byufootball.jpeg" alt="LaVell Edwards Stadium">
+        </section>
+
+        <div class="content-grid">
+            <div class="content-card" id="tradition">
+                <p class="eyebrow">the history</p>
+                <h2>Built on tradition</h2>
+                <p>LaVell Edwards Stadium: a 62,073-seat home framed by the Wasatch Mountains and named after the legendary coach who redifined BYU Football. On Saturday nights, the place comes alive. Some might even call it turbulant.</p>
+                <p>A former BYU fullback, Head Coach Kalani Sitake carries this program forward in the stadium named after the coach who helped shape its identity. That mix of history, a fired-up crowd, and football under the lights is what makes Provo nights feel so special.</p>
+                <p class="source-note">Sources: <a href="https://byucougars.com/news/2024/08/06/byu-football-100-seasons-great-moments">BYU football history</a> · <a href="https://byucougars.com/football-facilities">LaVell Edwards Stadium</a> · <a href="https://byucougars.com/staff/kalani-sitake">Kalani Sitake</a></p>
+            </div>
+
+            <div class="content-card" id="game-day">
+                <p class="eyebrow">Saturday in Provo</p>
+                <h2>Game-day traditions</h2>
+                <p>Between cougar tails, the ROC, and turbulence, Saturday nights are something special in Provo.</p>
+                <ol>
+                    <li>The setting:
+                        <ul>
+                            <li>LaVell Edwards Stadium</li>
+                            <li>The Wasatch Mountains</li>
+                        </ul>
+                    </li>
+                    <li>What to wear:
+                        <ul>
+                            <li>Blue and white</li>
+                        </ul>
+                    </li>
+                    <li>Game-day staples:
+                        <ul>
+                            <li>Cougar tail</li>
+                            <li>Fight song after a touchdown</li>
+                        </ul>
+                    </li>
+                </ol>
+                <p class="source-note">Learn about <a href="https://byucougars.com/fight-song">BYU's official fight song</a>.</p>
+            </div>
+
+            <div class="content-card video-card">
+                <p class="eyebrow">A Royal Blue Christmas</p>
+                <h2>Bear Bachmeier sings with Vocal Point</h2>
+                <p>Watch BYU quarterback Bear Bachmeier join BYU Vocal Point for their rendition of “Blue Christmas.”</p>
+                <div class="video-frame">
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/gSFiirQXq_M"
+                        title="Blue Christmas by BYU Vocal Point featuring Bear Bachmeier"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="source-note">Video by <a href="https://www.youtube.com/watch?v=gSFiirQXq_M">BYU Vocal Point</a>.</p>
+            </div>
+
+            <div class="content-card tableau-card" id="tableau">
+                <p class="eyebrow">See where Cougar fans show up</p>
+                <h2>Explore the college football fan map</h2>
+                <p>This interactive map shows the most-followed college football team by county. Look for BYU’s fan footprint across the country.</p>
+                <div class="tableau-frame">
+                    <tableau-viz
+                        id="tableauViz"
+                        src="https://public.tableau.com/views/CollegeFootballFollowerMap/CollegeFootballMap"
+                        toolbar="bottom"
+                        hide-tabs
+                        title="College Football Follower Map">
+                    </tableau-viz>
+                </div>
+                <p class="source-note">Visualization: <a href="https://public.tableau.com/app/profile/matt.sorenson/viz/CollegeFootballFollowerMap/CollegeFootballMap">College Football Follower Map on Tableau Public</a>. It compares the most-followed college team by county.</p>
+            </div>
+        </div>
+
+        <p class="back-to-top"><a href="#top">Back to top ↑</a></p>
+    </main>
+
+    <footer class="site-footer">
+        <p>BYU Football · Go Cougs</p>
+    </footer>
+
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>
